@@ -1,0 +1,79 @@
+name: Build Single HTML & Publish Release
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Release tag name (leave empty to update the "latest" release)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install --legacy-peer-deps
+
+      - name: Type check
+        run: npm run lint
+
+      - name: Build single-file HTML
+        run: npm run build:single
+
+      - name: Prepare release asset
+        run: |
+          test -f dist/index.html
+          cp dist/index.html dist/EAP-SCW1-Speaking-Prep.html
+          ls -lh dist/EAP-SCW1-Speaking-Prep.html
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_TAG: ${{ inputs.tag_name }}
+        run: |
+          if [[ "${{ github.ref }}" == refs/tags/* ]]; then
+            TAG="${{ github.ref_name }}"
+            TITLE="Release ${TAG}"
+          elif [ -n "$INPUT_TAG" ]; then
+            TAG="$INPUT_TAG"
+            TITLE="Release ${TAG}"
+          else
+            TAG="latest"
+            TITLE="Latest Build"
+            git tag -f "$TAG" "${{ github.sha }}"
+            git push origin "$TAG" --force
+          fi
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" \
+              --title "$TITLE" \
+              --notes "Single-file HTML bundle built from commit \`${{ github.sha }}\`."
+            gh release upload "$TAG" dist/EAP-SCW1-Speaking-Prep.html --clobber
+          else
+            gh release create "$TAG" dist/EAP-SCW1-Speaking-Prep.html \
+              --target "${{ github.sha }}" \
+              --title "$TITLE" \
+              --generate-notes
+          fi
