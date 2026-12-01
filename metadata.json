@@ -1,0 +1,6 @@
+{
+  "name": "EAP SCW1 Speaking Prep",
+  "description": "Y1S1 EAP SCW1 Speaking Exam preparation hub with universal answers and talking-point matrix for all 10 topics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

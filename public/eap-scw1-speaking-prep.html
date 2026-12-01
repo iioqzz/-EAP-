@@ -1,0 +1,1768 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>西浦 Y1S1 EAP SCW1 口语考试通用答案与全话题矩阵</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --amber: #92400e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(6px);
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { font-weight: 700; font-size: 16px; color: var(--text); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; font-weight: 500; }
+    .btn {
+      padding: 7px 14px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 28px 20px 64px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    .hero h1 { margin: 6px 0 8px; font-size: 24px; line-height: 1.3; }
+    .meta { font-size: 12px; color: var(--accent); font-weight: 600; }
+    .muted { font-size: 13px; color: var(--muted); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .search-input {
+      padding: 8px 12px;
+      width: 260px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+      background: var(--surface);
+    }
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+      margin-bottom: 28px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 1020px; font-size: 12.5px; text-align: left; }
+    th {
+      background: #f1f5f9;
+      padding: 12px 14px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--border);
+      color: #334155;
+    }
+    td {
+      padding: 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:last-child td { border-bottom: none; }
+    .topic-title { font-size: 14px; font-weight: 700; }
+    .num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #64748b; font-size: 12px; }
+    .topic-zh { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .prompt-q { font-weight: 600; color: var(--text); margin-bottom: 4px; }
+    .recall { font-size: 11.5px; color: var(--amber); font-weight: 600; margin-top: 4px; }
+    .lexis-list { margin: 0; padding-left: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 36px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .strategy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .strategy-card h4 { margin: 6px 0; font-size: 15px; }
+    .strategy-card p { margin: 0; font-size: 13px; color: var(--muted); }
+    .topic-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .topic-chip {
+      padding: 6px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+    .card-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      background: #f8fafc;
+    }
+    .card-header h3 { margin: 4px 0 0; font-size: 19px; }
+    .back-top { font-size: 12px; font-weight: 600; white-space: nowrap; }
+    .prompt-box { padding: 16px 22px; border-bottom: 1px solid var(--border); font-size: 14px; }
+    .prep-notes { padding: 14px 22px; border-bottom: 1px solid var(--border); background: #f8fafc; }
+    .prep-notes ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; color: #334155; }
+    .sub-label { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    .speech-section { padding: 18px 22px; }
+    .seg-row {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .seg-row:last-child { border-bottom: none; }
+    .seg-label strong { display: block; font-size: 13px; }
+    .seg-label span { font-size: 12px; color: var(--muted); }
+    .seg-body p { margin: 0 0 6px; font-size: 14.5px; }
+    .seg-phrases { font-size: 12px; color: var(--muted); }
+    mark.c1-mark {
+      background: var(--accent-soft);
+      color: #1e3a8a;
+      padding: 1px 4px;
+      border-bottom: 1px solid #93c5fd;
+      font-weight: 600;
+    }
+    body.hide-highlights mark.c1-mark {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+      border-bottom: none;
+      font-weight: inherit;
+    }
+    .pivot-tip {
+      padding: 14px 22px;
+      background: #fffbeb;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      color: #78350f;
+    }
+    .part2-section { padding: 18px 22px; }
+    .q-block { padding: 14px 0; border-bottom: 1px solid #f1f5f9; }
+    .q-block:last-child { border-bottom: none; }
+    .q-verb { font-size: 12px; font-weight: 700; color: var(--accent); }
+    .q-title { font-size: 15px; font-weight: 700; margin: 2px 0 8px; }
+    .bullets { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; margin-bottom: 10px; }
+    .bullet-item { background: #f8fafc; border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; font-size: 12.5px; }
+    .model-ans { margin: 0 0 6px; font-size: 14px; }
+    .frame { margin: 0; font-size: 12.5px; color: var(--muted); }
+    .frame code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #1e3a8a; background: #eff6ff; padding: 2px 5px; border-radius: 4px; }
+    @media (max-width: 720px) {
+      .seg-row { grid-template-columns: 1fr; gap: 4px; }
+    }
+    @media print {
+      header, .toolbar, .topic-nav, .back-top { display: none !important; }
+      body { background: #fff; }
+      .card, .hero, .table-wrap { break-inside: avoid-page; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="brand">EAP SCW1 Speaking Prep · 离线完全版</div>
+      <nav class="nav-links">
+        <a href="#matrix">全话题矩阵总表</a>
+        <a href="#strategy">一材多用策略</a>
+        <a href="#answers">10大话题通用答案</a>
+        <a href="#rubric">考试规则与评分标准</a>
+      </nav>
+      <div style="display:flex;gap:8px;">
+        <button class="btn" onclick="document.body.classList.toggle('hide-highlights')">切换词伙高亮</button>
+        <button class="btn btn-primary" onclick="window.print()">打印 / 存为 PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="meta">Xi'an Jiaotong-Liverpool University · Y1S1 EAP SCW1 (15% Module Mark)</div>
+      <h1>西浦 Y1S1 口语考试通关手册：全话题内容矩阵与通用答案</h1>
+      <p class="muted" style="margin:0;">涵盖官方练习册全部 10 个核心话题（University, Communication, Health, Jobs, People, Environment, Technology, Education, Places, Change）及考友实测回忆重点（家乡 / 建筑 / Change）。</p>
+    </section>
+
+    <section id="matrix">
+      <div class="toolbar">
+        <div>
+          <h2 style="margin:0;font-size:20px;">一、全话题备考内容总表（每个话题可以说什么）</h2>
+        </div>
+        <input id="searchBox" class="search-input" type="text" placeholder="搜索话题、关键词或 C1 词伙..." oninput="filterMatrix()" />
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:155px;">话题 Topic</th>
+              <th style="width:210px;">Part 1 题卡与通用故事</th>
+              <th style="width:185px;">Part 2 · List / Define</th>
+              <th style="width:185px;">Part 2 · Explain</th>
+              <th style="width:185px;">Part 2 · Suggest</th>
+              <th style="width:185px;">Part 2 · Argue / Speculate</th>
+              <th style="width:165px;">C1 高分核心词伙</th>
+            </tr>
+          </thead>
+          <tbody id="matrixBody">
+            
+      <tr data-topic="university 大学与校园生活 academic transition independent learning communal living personal boundaries mutual compromise">
+        <td>
+          <div class="topic-title"><span class="num">01</span> <a href="#topic-university">University</a></div>
+          <div class="topic-zh">大学与校园生活</div>
+          <div class="recall">★ 高频回忆：校园建筑 (Architecture / Campus buildings) 常与 Places 联动</div>
+        </td>
+        <td>
+          <div class="prompt-q">Describe a challenge that you have faced during your studies.</div>
+          <div class="muted">大一适应全英文学术课堂与小组展示（克服畏难→拆解任务→去图书馆排练→收获自信）。</div>
+        </td>
+        <td>图书馆 (library)、教学楼 (lecture halls)、实验室 (laboratories)、体育馆 (sports centre)、宿舍 (dormitories)。</td>
+        <td>住校原因：通勤省时 (cut commuting time)、学费性价比高 (affordable)、建立社交圈 (build social networks) 与培养独立性。</td>
+        <td>制定宿舍公约 (house rules)、主动开放沟通 (open communication)、互相尊重作息与边界 (respect personal boundaries)。</td>
+        <td>合住更利于培养人际情商与低成本互助，而独居提供专注空间；大一建议合住、高年级按学习需求选择。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>academic transition</li><li>independent learning</li><li>communal living</li><li>personal boundaries</li><li>mutual compromise</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="communication 沟通与公众演讲 stage fright active listening mutual understanding articulate clearly coherent structure">
+        <td>
+          <div class="topic-title"><span class="num">02</span> <a href="#topic-communication">Communication</a></div>
+          <div class="topic-zh">沟通与公众演讲</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe a time when you had difficulty communicating.</div>
+          <div class="muted">小组英文合作时因语速过快、用词模糊导致分工重叠，改用思维导图+文字确认成功解决。</div>
+        </td>
+        <td>个人学术演讲 (individual presentations)、小组汇报 (group pitches)、研讨会辩论 (seminar discussions/debates)。</td>
+        <td>怯场原因：害怕当众出丑 (fear of judgment)、担心忘词或口音失误、缺乏充分演练与受众眼神压力。</td>
+        <td>充分准备关键词卡片、对着镜子或朋友试讲 (rehearse aloud)、深呼吸控速、把注意力放在传递信息而非完美无瑕。</td>
+        <td>组织规划力 (organisation) 是底层地基，演讲是放大器；没有条理再会说也显空洞，因此二者相辅相成，但组织力更决定长期执行。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>stage fright</li><li>active listening</li><li>mutual understanding</li><li>articulate clearly</li><li>coherent structure</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="health 健康与智能设备 sedentary lifestyle preventative healthcare sleep hygiene self-monitoring mental wellbeing">
+        <td>
+          <div class="topic-title"><span class="num">03</span> <a href="#topic-health">Health</a></div>
+          <div class="topic-zh">健康与智能设备</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe some habits that are important for physical health.</div>
+          <div class="muted">坚持“固定睡眠+傍晚校园快走/慢跑+少糖多水”三大核心习惯，提升专注力与抗压能力。</div>
+        </td>
+        <td>智能手表/手环 (smartwatches/fitness trackers)、智能体脂秤 (smart scales)、血糖/心率监测器、智能水杯。</td>
+        <td>负面影响：屏幕蓝光扰乱睡眠 (disrupts sleep patterns)、久坐不动导致肥胖颈椎病 (sedentary lifestyle)、信息过载引发焦虑。</td>
+        <td>用步数/运动 App 设定微目标、饮食打卡追踪热量、冥想 App 减压、设置久坐提醒 (sedentary reminders)。</td>
+        <td>总体利大于弊（量化反馈激励自律），但前提是理性看待数据、避免“数据焦虑”或过度依赖设备替代医生。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>sedentary lifestyle</li><li>preventative healthcare</li><li>sleep hygiene</li><li>self-monitoring</li><li>mental wellbeing</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="jobs 职业、工作环境与安全 work-life balance employee retention ergonomic workspace hybrid working model public safety net">
+        <td>
+          <div class="topic-title"><span class="num">04</span> <a href="#topic-jobs">Jobs</a></div>
+          <div class="topic-zh">职业、工作环境与安全</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe a job that requires good technology skills.</div>
+          <div class="muted">数据分析师 (Data Analyst)：需掌握 Python/SQL 与数据可视化，更要将冰冷数据转化为通俗商业/医疗决策。</div>
+        </td>
+        <td>工作场所：传统办公室 (open-plan offices)、远程居家 (home offices)、实验室/工厂、户外高危岗位（消防员/飞行员）。</td>
+        <td>舒适环境为何重要：提升专注与效率 (boost productivity)、减少职业倦怠 (prevent burnout)、吸引并留住核心人才。</td>
+        <td>改善条件：人体工学座椅与自然采光、弹性办公制度 (flexible hours)、心理健康支持；减少急救需求则靠安全培训与日常预防。</td>
+        <td>居家 vs 现场：混合办公 (hybrid work) 最优；急救服务应当对所有人免费兜底（体现社会公平与公共安全），但需防滥用。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>work-life balance</li><li>employee retention</li><li>ergonomic workspace</li><li>hybrid working model</li><li>public safety net</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="people 历史人物与名人效应 role model social influence philanthropic work critical evaluation public visibility">
+        <td>
+          <div class="topic-title"><span class="num">05</span> <a href="#topic-people">People</a></div>
+          <div class="topic-zh">历史人物与名人效应</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe a person from history who made a big impact.</div>
+          <div class="muted">屠呦呦：在简陋条件下查阅两千古籍并亲身试药，提取青蒿素拯救数百万疟疾患者，不追名逐利。</div>
+        </td>
+        <td>成名途径：演艺体育天赋 (artistic/athletic talent)、科研或商业突破、社交媒体网红/自媒体创作 (social media creators)。</td>
+        <td>想出名的原因：经济回报丰厚 (financial rewards)、获得社会认可与成就感、拥有改变议题的话语权 (platform for influence)。</td>
+        <td>名人如何助人：发起环保/教育公益募捐、利用庞大粉丝群破除偏见或科普健康知识、担任青年正向榜样。</td>
+        <td>是否应听从名人建议：绝不能盲从 (blindly follow)；在非专业领域（如医疗、理财）听取明星建议往往存在商业误导风险。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>role model</li><li>social influence</li><li>philanthropic work</li><li>critical evaluation</li><li>public visibility</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="environment 环境污染与循环回收 single-use plastics carbon footprint landfill overflow circular economy behavioural incentive">
+        <td>
+          <div class="topic-title"><span class="num">06</span> <a href="#topic-environment">Environment</a></div>
+          <div class="topic-zh">环境污染与循环回收</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe some types of pollution that affect your city.</div>
+          <div class="muted">城市两大污染：早晚高峰汽车尾气带来的空气问题 + 外卖兴起导致的一次性塑料垃圾；电动公交正在改善。</div>
+        </td>
+        <td>可回收物：纸张纸板 (paper/cardboard)、塑料瓶 (PET plastics)、玻璃瓶、铝罐与旧电子产品 (e-waste)。</td>
+        <td>回收的重要性：减少垃圾填埋占地 (landfill waste)、节约原材料与能源消耗、降低对野生动物生态的伤害。</td>
+        <td>社区鼓励方式：楼下设清晰图文分类箱、积分兑换日用品奖励 (reward schemes)、学校/居委会定期科普。</td>
+        <td>回收影响大吗：有用但不是万能灵药；真正核心在于前端“减量与重复使用” (Reduce &amp; Reuse)，加上企业生产端约束。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>single-use plastics</li><li>carbon footprint</li><li>landfill overflow</li><li>circular economy</li><li>behavioural incentive</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="technology 科技设备与网络隐私 digital footprint two-factor authentication identity theft data encryption shared accountability">
+        <td>
+          <div class="topic-title"><span class="num">07</span> <a href="#topic-technology">Technology</a></div>
+          <div class="topic-zh">科技设备与网络隐私</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe a device that is helpful in your life.</div>
+          <div class="muted">带手写笔的平板电脑：无纸化批注课件、关键词秒搜笔记、分屏阅读写作，轻便且环保。</div>
+        </td>
+        <td>联网设备：智能手机、笔记本/平板、智能家居（音箱/摄像头）、联网可穿戴设备（智能手表）。</td>
+        <td>分享隐私的危险：身份盗窃与金融诈骗 (identity theft &amp; scams)、精准人肉追踪 (stalking)、数据泄露后无法彻底删除。</td>
+        <td>保护隐私方法：开启双因素认证 (2FA)、定期更新强密码、谨慎授予 App 定位/相册权限、避免使用未加密公共 Wi-Fi。</td>
+        <td>科技公司该负责吗：应当承担主要技术安全责任（默认加密、反诈拦截），但个人用户的安全意识同样不可或缺。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>digital footprint</li><li>two-factor authentication</li><li>identity theft</li><li>data encryption</li><li>shared accountability</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="education 学科挑战、考试与压力管理 rote memorisation continuous assessment time management prevent cramming holistic evaluation">
+        <td>
+          <div class="topic-title"><span class="num">08</span> <a href="#topic-education">Education</a></div>
+          <div class="topic-zh">学科挑战、考试与压力管理</div>
+          
+        </td>
+        <td>
+          <div class="prompt-q">Describe a subject that you found challenging at school.</div>
+          <div class="muted">高中物理（或数学/学术写作）：从死记公式失败，到画图理解底层原理+同伴互讲实现突破。</div>
+        </td>
+        <td>考试类型：闭卷笔试 (closed-book written exams)、开卷考试、口试 (oral assessments/vivas)、实操实验考核。</td>
+        <td>制定复习计划的意义：避免临时抱佛脚 (prevent cramming)、均衡分配弱势学科时间、掌控进度降低未知焦虑。</td>
+        <td>考前减压方法：番茄工作法劳逸结合、保证睡眠不熬夜、适度有氧散步、考前做全真限时模拟熟悉节奏。</td>
+        <td>多考试 vs 多平时作业 (coursework)：平时作业+演讲更能体现真实批判思维与持续努力，减少“一考定胜负”的偶然性。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>rote memorisation</li><li>continuous assessment</li><li>time management</li><li>prevent cramming</li><li>holistic evaluation</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="places 地点、家乡与建筑绿地 cultural heritage urban green spaces architectural harmony urban heat island sustainable planning">
+        <td>
+          <div class="topic-title"><span class="num">09</span> <a href="#topic-places">Places</a></div>
+          <div class="topic-zh">地点、家乡与建筑绿地</div>
+          <div class="recall">★ 考场高频回忆：曾考过“描述你的家乡 (Hometown)”与“建筑 (Architecture)”！</div>
+        </td>
+        <td>
+          <div class="prompt-q">Describe a place where you had a special experience.</div>
+          <div class="muted">苏州平江路（或金鸡湖畔）：粉墙黛瓦与小桥流水交织，期末高压后傍晚漫步喝茶彻底治愈身心（可秒变家乡/建筑题）。</div>
+        </td>
+        <td>苏州名胜：古典园林（拙政园 Humble Administrator’s Garden）、平江路历史街区、金鸡湖与苏州博物馆（贝聿铭设计建筑）。</td>
+        <td>城市绿地公园的意义：吸收二氧化碳改善微气候 (urban heat island)、提供免费社交与运动空间、显著缓解都市人心理焦虑。</td>
+        <td>维护绿地：自觉带走垃圾不踩踏草坪、参与社区植树/护绿志愿活动、通过城市规划法规保护现有公园不被商业开发吞并。</td>
+        <td>是否应限制城市建筑数量：应当适度控制高密度开发（保留通风廊道与公共绿地），而非一刀切禁止建设，因为人口住房需求也需满足。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>cultural heritage</li><li>urban green spaces</li><li>architectural harmony</li><li>urban heat island</li><li>sustainable planning</li>
+          </ol>
+        </td>
+      </tr>
+
+      <tr data-topic="change 人生变迁与现代交通 public transit network traffic congestion electric mobility urban connectivity gradual transition">
+        <td>
+          <div class="topic-title"><span class="num">10</span> <a href="#topic-change">Change</a></div>
+          <div class="topic-zh">人生变迁与现代交通</div>
+          <div class="recall">★ 考场高频回忆：群里同学实测刚考过 Change！务必熟练！</div>
+        </td>
+        <td>
+          <div class="prompt-q">Describe a change that happened during your life.</div>
+          <div class="muted">离开家乡到异地读大学独立生活：从父母包办到自主管理预算、时间与乘坐地铁高铁穿梭城市，学会适应与独立。</div>
+        </td>
+        <td>现代交通：高铁 (high-speed rail)、城市地铁、电动汽车 (EVs)、共享单车 (bike-sharing schemes)。</td>
+        <td>如何改善城市：大幅缩短通勤耗时 (slash commute times)、缓解路面拥堵、连接偏远郊区促进经济就业流动。</td>
+        <td>兼顾环保的举措：大力补贴公共交通与电动公交、建设安全连贯的自行车道、收取拥堵费用于植树或新能源研发。</td>
+        <td>是否应禁止私家车进城：市中心核心区可设无车步行区，但全市“一刀切禁车”不可行（考虑老人出行、应急与郊区覆盖不足）。</td>
+        <td>
+          <ol class="lexis-list">
+            <li>public transit network</li><li>traffic congestion</li><li>electric mobility</li><li>urban connectivity</li><li>gradual transition</li>
+          </ol>
+        </td>
+      </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="strategy">
+      <h2 style="margin:0 0 12px;font-size:20px;">二、考场保底：3 个故事核串联 10 个话题（一材多用）</h2>
+      <div class="grid-3">
+        
+      <div class="strategy-card">
+        <div class="meta">策略 01 · 覆盖 University / Communication / Education / Technology / Change</div>
+        <h4>“西浦新生转型”万能故事核 (The XJTLU Transition Core)</h4>
+        <p>大一上学期从高中应试模式切换到西浦全英文互动课堂，同时用平板做笔记、参与小组英文展示。这一个真实经历稍换侧重点，就能通吃 5 个话题的 Part 1！</p>
+      </div>
+
+      <div class="strategy-card">
+        <div class="meta">策略 02 · 覆盖 Places / Environment / Health / Change</div>
+        <h4>“苏州城市与绿地生活”万能素材核 (The Suzhou Balance Core)</h4>
+        <p>结合苏州金鸡湖/独墅湖生态公园、现代轨道交通与古城建筑（Hometown/Architecture），用“快节奏学习中走进城市绿地骑行慢跑、低碳通勤”串联地点、环保、健康与城市变迁。</p>
+      </div>
+
+      <div class="strategy-card">
+        <div class="meta">策略 03 · 覆盖 Jobs / People / Technology</div>
+        <h4>“AI 时代职业与自律”万能思辨核 (The Digital Responsibility Core)</h4>
+        <p>无论考官问“科技技能工作”、“历史/名人影响”还是“网络安全与设备”，核心辩证逻辑都是：技术/榜样是双刃剑（double-edged sword），关键在于人类如何保持批判性思维（critical thinking）与伦理底线。</p>
+      </div>
+      </div>
+    </section>
+
+    <section id="answers">
+      <h2 style="margin:0 0 12px;font-size:20px;">三、10 大话题通用满分答案（Part 1 四段式示范 + Part 2 四类提问模板）</h2>
+      <div class="topic-nav">
+        <a class="topic-chip" href="#topic-university">01 University · 大学与校园生活</a><a class="topic-chip" href="#topic-communication">02 Communication · 沟通与公众演讲</a><a class="topic-chip" href="#topic-health">03 Health · 健康与智能设备</a><a class="topic-chip" href="#topic-jobs">04 Jobs · 职业、工作环境与安全</a><a class="topic-chip" href="#topic-people">05 People · 历史人物与名人效应</a><a class="topic-chip" href="#topic-environment">06 Environment · 环境污染与循环回收</a><a class="topic-chip" href="#topic-technology">07 Technology · 科技设备与网络隐私</a><a class="topic-chip" href="#topic-education">08 Education · 学科挑战、考试与压力管理</a><a class="topic-chip" href="#topic-places">09 Places · 地点、家乡与建筑绿地</a><a class="topic-chip" href="#topic-change">10 Change · 人生变迁与现代交通</a>
+      </div>
+      
+      <article class="card topic-article" id="topic-university">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 01 · 大学与校园生活 · 158 words</div>
+            <h3>University — 通用高分答案与 Part 2 问答框架</h3>
+            <div class="recall">★ 高频回忆：校园建筑 (Architecture / Campus buildings) 常与 Places 联动</div>
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a challenge that you have faced during your studies.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>从“中文被动听课”过渡到“全英文学术小组展示与自主时间管理”的逆袭故事。</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe an academic skill you had to learn at university. ｜ Describe a building or facility on your campus that you often use.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>What: English academic lectures + group presentation (Y1S1)</li><li>Why hard: fast pace, unfamiliar terminology, shy to speak up</li><li>Action: recorded notes on tablet, rehearsed with group, office hours</li><li>Result: boosted confidence, better time management &amp; teamwork</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Context</strong>
+                <span>切题引入</span>
+              </div>
+              <div class="seg-body">
+                <p>One of the <mark class="c1-mark">most memorable challenges</mark> I have encountered in my studies was adapting to an <mark class="c1-mark">all-English academic environment</mark> during my <mark class="c1-mark">very first semester</mark> at university.</p>
+                <div class="seg-phrases">得分词伙：most memorable challenges · all-English academic environment · very first semester</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Core Details &amp; Example</strong>
+                <span>细节与痛点</span>
+              </div>
+              <div class="seg-body">
+                <p>Unlike high school, where teachers <mark class="c1-mark">spoon-fed</mark> us exam techniques, university required <mark class="c1-mark">independent research</mark> and <mark class="c1-mark">active participation</mark> in seminars. Initially, I struggled to <mark class="c1-mark">keep up with</mark> dense reading lists and technical vocabulary, especially when preparing for a ten-minute group presentation. I <mark class="c1-mark">felt overwhelmed</mark> because I was afraid of making grammatical mistakes in front of my peers.</p>
+                <div class="seg-phrases">得分词伙：spoon-fed · independent research · active participation · keep up with · felt overwhelmed</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Action &amp; Breakthrough</strong>
+                <span>应对与突破</span>
+              </div>
+              <div class="seg-body">
+                <p>To <mark class="c1-mark">overcome this hurdle</mark>, I completely <mark class="c1-mark">restructured my daily routine</mark>. I started breaking complex assignments into <mark class="c1-mark">manageable milestones</mark>, visited my tutor during office hours for <mark class="c1-mark">constructive feedback</mark>, and practised speaking aloud with my teammates in the campus library every evening.</p>
+                <div class="seg-phrases">得分词伙：overcome this hurdle · restructured my daily routine · manageable milestones · constructive feedback</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Wrap-up</strong>
+                <span>升华收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>Not only did this experience dramatically improve my academic fluency, but it also taught me <mark class="c1-mark">resilience</mark>. Looking back, <mark class="c1-mark">stepping out of my comfort zone</mark> turned an intimidating obstacle into a valuable <mark class="c1-mark">stepping stone</mark> for my future studies.</p>
+                <div class="seg-phrases">得分词伙：Not only did... · resilience · stepping out of my comfort zone · stepping stone</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>如果抽到“介绍校园建筑”，只需把第 2–3 段聚焦到“我在 Central Building / 图书馆小组讨论区如何攻克这一学习挑战”，完美复用！
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some different buildings on campus?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">学习类：lecture halls, multi-functional library</div><div class="bullet-item">科研类：science laboratories, computer labs</div><div class="bullet-item">生活类：student dormitories, dining halls, sports complex</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>A modern university campus typically consists of several distinct types of buildings. For academic purposes, there are large lecture theatres, seminar rooms, and well-equipped laboratories for hands-on experiments. At the heart of most campuses is the library, which serves not just as a book repository, but as a collaborative study hub. Beyond academics, you will also find residential dormitories, canteens, and recreational facilities like a sports centre.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>A typical [university/setting] includes several functional spaces: first, [academic facilities] for study; second, [collaborative hubs]; and finally, [living/recreational areas] that support daily wellbeing.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why do many students live in dormitories?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">经济实惠：比校外租房便宜且含水电安全保障</div><div class="bullet-item">通勤便利：步行几分钟到教学楼，省下大量时间</div><div class="bullet-item">社交归属：快速结识同龄人，缓解离家孤独感</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>There are two main reasons why dormitories are so popular, particularly among first-year students. Financially, on-campus housing is considerably more affordable and safer than renting a private apartment. Practically, living just a short walk from lecture halls eliminates daily commuting stress and makes it much easier to form study groups or attend early-morning classes. It also creates a built-in community, which helps new students avoid feeling isolated.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>There are two primary reasons for this trend. From a practical perspective, [reason 1 + example]. Moreover, socially/financially speaking, [reason 2 + impact].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can students get along with their roommates more effectively?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">提前立规矩：开学初沟通作息、卫生轮值与空调温度</div><div class="bullet-item">学会换位思考：使用耳机、轻手轻脚减少干扰</div><div class="bullet-item">保留共同活动：偶尔一起吃饭分享零食增进默契</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>The key to harmonious shared living is establishing clear boundaries early on. Students should have an honest conversation during their first week about sleep schedules, cleaning rotas, and noise levels. On top of that, small everyday gestures—such as wearing headphones late at night or asking before inviting guests over—go a long way in showing mutual respect and preventing minor irritations from escalating into conflicts.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>To address this effectively, the most practical step is to [action 1] early on. In addition, [action 2] can go a long way in preventing misunderstandings and building mutual trust.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Which do you think is better? Living alone, or with roommates?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">对比视角：独居=绝对隐私与专注；合住=社交锻炼与省钱</div><div class="bullet-item">明确立场：倾向“大学初期合住，后期视需求独居”的平衡观点</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>While living alone certainly offers unmatched privacy and a distraction-free environment for studying, I personally believe living with roommates is more beneficial, especially in the first year of university. Sharing a space forces young adults to develop empathy, conflict-resolution skills, and compromise. As long as roommates maintain basic respect, the emotional support and companionship far outweigh the occasional inconvenience.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>While [Option A] certainly offers [benefit A], I tend to believe that [Option B] is more advantageous overall, particularly because [core reason]. That said, it ultimately depends on [condition].</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-communication">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 02 · 沟通与公众演讲 · 163 words</div>
+            <h3>Communication — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a time when you had difficulty communicating.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>跨文化/跨专业小组讨论中因“语言表达不清+不敢打断”导致任务理解偏差，后通过视觉化图表与积极确认化解。</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe a presentation or speech you had to give. ｜ Describe a misunderstanding you resolved through better communication.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Context: First international group project / unfamiliar terminology</li><li>Difficulty: spoke too fast, nervous, misunderstood task division</li><li>Fix: drew simple mind map, used clarifying questions, shared written summary</li><li>Lesson: active listening &amp; clarity matter more than fancy words</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Context</strong>
+                <span>背景铺垫</span>
+              </div>
+              <div class="seg-body">
+                <p>A situation where I <mark class="c1-mark">genuinely struggled</mark> to communicate occurred during a collaborative university project in my first few weeks on campus, when I was paired with teammates from diverse academic and linguistic backgrounds.</p>
+                <div class="seg-phrases">得分词伙：genuinely struggled · collaborative project · diverse linguistic backgrounds</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Core Details &amp; Example</strong>
+                <span>冲突与障碍</span>
+              </div>
+              <div class="seg-body">
+                <p>We were asked to design a short poster presentation in English <mark class="c1-mark">within a tight deadline</mark>. Because I felt anxious about expressing complex ideas in a second language, I rushed through my explanation and <mark class="c1-mark">relied on vague phrases</mark>. <mark class="c1-mark">Consequently</mark>, my teammates misunderstood which section I was responsible for, and we ended up <mark class="c1-mark">duplicating half of the research</mark>.</p>
+                <div class="seg-phrases">得分词伙：within a tight deadline · relied on vague phrases · consequently · duplicating half of the research</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Resolution &amp; Strategy</strong>
+                <span>解决过程</span>
+              </div>
+              <div class="seg-body">
+                <p>Once we realised the confusion, I suggested slowing down and switching from <mark class="c1-mark">purely verbal discussion</mark> to <mark class="c1-mark">visual communication</mark>. I sketched a simple mind map on a whiteboard and followed up with a <mark class="c1-mark">concise bulleted summary</mark> in our group chat to confirm everyone’s exact role.</p>
+                <div class="seg-phrases">得分词伙：purely verbal discussion · visual communication · concise bulleted summary · confirm everyone’s role</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Wrap-up</strong>
+                <span>感悟收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>That experience taught me a vital lesson: <mark class="c1-mark">effective communication</mark> is rarely about using complicated vocabulary; rather, it depends on <mark class="c1-mark">active listening</mark>, checking for <mark class="c1-mark">mutual understanding</mark>, and choosing the <mark class="c1-mark">clearest medium</mark>.</p>
+                <div class="seg-phrases">得分词伙：effective communication · active listening · mutual understanding · clearest medium</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>如果问到“难忘的演讲经历”，只需保留第 2 段和第 3 段并把“海报讨论”微调为“准备并上台做 5 分钟口头汇报”，逻辑丝滑。
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some different types of public speaking at university?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">评估类：assessed individual or group presentations</div><div class="bullet-item">互动类：seminar discussions and academic debates</div><div class="bullet-item">课外类：student club pitches or welcome speeches</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>At university, public speaking takes several forms, both formal and informal. The most common type is assessed academic presentations, where students present research findings either individually or in teams. Additionally, students frequently participate in seminar debates, defend their ideas during Q&amp;A sessions, or deliver persuasive speeches when running for student union and club leadership roles.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>In a university context, [topic] generally falls into formal and informal categories: academically, we see [example 1 &amp; 2], while outside the classroom, students engage in [example 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why are many people afraid of public speaking?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">心理因素：害怕被评判 (fear of negative evaluation)</div><div class="bullet-item">语言/准备因素：担心大脑空白 (mind going blank) 或发音卡顿</div><div class="bullet-item">生理反应：聚光灯效应放大紧张感</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>I think public speaking triggers anxiety primarily because of the fear of social judgment. When standing in front of an audience, people become hyper-aware of every pause or minor slip, worrying that their credibility will suffer. Furthermore, if someone is speaking in a second language or feels underprepared, the fear of forgetting key points creates a vicious cycle of nervousness.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>The root cause of this phenomenon is largely psychological. People tend to worry about [concern 1], which is often amplified when [contextual factor], creating unnecessary pressure.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can people feel less nervous about speaking in public?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">模拟演练：提前计时彩排，把开场白练熟建立前30秒安全感</div><div class="bullet-item">结构化笔记：用关键词代替逐字稿，防止背稿卡壳</div><div class="bullet-item">心理建设：把听众当成交流伙伴，放慢语速留出思考呼吸</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>To ease stage fright, thorough preparation is essential, especially memorising the first two sentences so you start smoothly. Instead of reading a word-for-word script, speakers should rely on concise cue cards, which keeps delivery natural. Practising in front of a small group of supportive friends and consciously pausing to breathe also helps regulate adrenaline.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>A highly effective way to tackle this is through [method 1], which builds immediate confidence. Alongside that, [method 2] helps people stay calm and natural under pressure.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">What is the more important skill for success? Public speaking or organisation?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">分析双方：演讲提升可见度与说服力；组织力保证内容扎实与按时交付</div><div class="bullet-item">立场选择：组织力更基础（甚至支撑了一场好演讲的逻辑结构）</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Although public speaking is undeniably valuable for leadership and making a strong first impression, I would argue that organisation is the more fundamental skill for long-term success. Even the most charismatic speaker cannot sustain credibility without reliable time management and structured thinking. In fact, good organisation is the very foundation that makes a speech coherent and persuasive in the first place.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Although [Skill A] is undeniably valuable for [visibility/short-term impact], I would argue that [Skill B] is more fundamental in the long run, because it serves as the foundation for [core outcome].</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-health">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 03 · 健康与智能设备 · 158 words</div>
+            <h3>Health — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe some habits that are important for physical health.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>把“规律作息 + 碎片化运动（傍晚慢跑/步数打卡）+ 均衡饮食”包装成亲身实践的“精力管理法则”。</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe a healthy lifestyle change you have made recently. ｜ Describe how you stay physically and mentally healthy during busy exam weeks.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Habit 1: Consistent sleep schedule (7-8h, screens off 30m before bed)</li><li>Habit 2: Regular moderate exercise (30-min evening jog around campus lake)</li><li>Habit 3: Mindful nutrition &amp; hydration (less sugary drinks)</li><li>Outcome: better concentration in morning lectures &amp; lower stress</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Context</strong>
+                <span>总起定调</span>
+              </div>
+              <div class="seg-body">
+                <p>When it comes to maintaining good physical health, I believe that <mark class="c1-mark">consistency</mark> in <mark class="c1-mark">small daily habits</mark> matters far more than intense, <mark class="c1-mark">short-lived fitness routines</mark>.</p>
+                <div class="seg-phrases">得分词伙：consistency · small daily habits · short-lived fitness routines</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Core Habits (Sleep &amp; Exercise)</strong>
+                <span>核心习惯一与二</span>
+              </div>
+              <div class="seg-body">
+                <p><mark class="c1-mark">First and foremost</mark>, prioritising quality sleep is essential. As a university student, it is tempting to stay up late scrolling on a phone, yet getting seven to eight hours of <mark class="c1-mark">uninterrupted rest</mark> significantly strengthens the <mark class="c1-mark">immune system</mark> and sharpens focus. Secondly, I make a conscious effort to <mark class="c1-mark">incorporate moderate exercise</mark> into my schedule, such as a thirty-minute <mark class="c1-mark">brisk walk</mark> or jog around the lake in the evening.</p>
+                <div class="seg-phrases">得分词伙：first and foremost · uninterrupted rest · immune system · incorporate moderate exercise · brisk walk</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Diet &amp; Mental Link</strong>
+                <span>核心习惯三与联动效应</span>
+              </div>
+              <div class="seg-body">
+                <p>Equally important is <mark class="c1-mark">balanced nutrition</mark> and <mark class="c1-mark">proper hydration</mark>. Simply swapping sugary beverages for water and adding fresh vegetables to daily meals prevents afternoon <mark class="c1-mark">energy crashes</mark>. On top of the physical benefits, these routines act as a <mark class="c1-mark">natural stress reliever</mark> during demanding academic weeks.</p>
+                <div class="seg-phrases">得分词伙：balanced nutrition · proper hydration · energy crashes · natural stress reliever</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Wrap-up</strong>
+                <span>总结收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>Ultimately, treating sleep, movement, and diet as <mark class="c1-mark">interconnected pillars</mark> rather than <mark class="c1-mark">isolated chores</mark> has helped me feel more <mark class="c1-mark">energetic and resilient</mark> every single day.</p>
+                <div class="seg-phrases">得分词伙：interconnected pillars · isolated chores · energetic and resilient</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>如果 Part 2 考到 Health（重点结合了 Smart devices &amp; Health apps），你在 Part 1 也可以顺带提一句“我会用智能手表记录步数与睡眠时长”。
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some different smart devices?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">穿戴类：smartwatches, fitness wristbands</div><div class="bullet-item">居家类：smart scales, air purifiers, smart speakers</div><div class="bullet-item">移动医疗类：portable blood pressure / sleep monitors</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Nowadays, a wide variety of smart devices are integrated into everyday life. The most recognisable ones are smartphones and wearable trackers like smartwatches, which monitor heart rate and daily step counts. Inside the home, people also use smart scales to track body composition, smart speakers for voice assistance, and even connected sleep monitors to analyse rest quality.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Today, smart devices span several categories—from everyday wearables like [example 1] to connected home appliances such as [example 2] and specialised tools like [example 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why do some people think that technology is bad for health?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">久坐与视力：长时间盯电脑手机导致眼疲劳、颈椎痛和缺乏运动</div><div class="bullet-item">睡眠破坏：睡前刷短视频导致蓝光抑制褪黑素、熬夜成瘾</div><div class="bullet-item">心理健康：社交媒体攀比带来焦虑</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Critics often point out that technology encourages a sedentary lifestyle. Spending hours hunched over laptops or smartphones reduces physical activity and frequently leads to eye strain and neck pain. Moreover, using screens late at night exposes users to blue light and endless notifications, which disrupts natural sleep cycles and contributes to chronic fatigue and anxiety.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Many people hold this concern mainly because [technology/habit] promotes [negative behaviour], which directly causes [physical/mental consequence] over time.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can people use apps to improve their health?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">运动追踪：记录步数、跑步配速和居家跟练视频</div><div class="bullet-item">饮食与喝水：记录卡路里和定时喝水提醒</div><div class="bullet-item">心理调节：使用冥想呼吸 (mindfulness) 和睡眠白噪音 App</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Health apps can be powerful tools when used deliberately. For instance, fitness apps offer guided home workouts and track daily step targets, making exercise feel like an achievable game. People can also use nutrition trackers to become more aware of hidden sugars in their diet, or mindfulness apps to practise ten-minute breathing exercises before going to sleep.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>People can leverage apps in practical ways: for example, using [tool type 1] to build consistency through tracking, and [tool type 2] to support [secondary aspect].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Do you think that new technologies are helping people to improve their health?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">肯定面：早筛预警、远程问诊、运动数据可视化激励自律</div><div class="bullet-item">保留面：久坐与信息焦虑副作用依然存在，技术只是工具，关键在自控力</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>On balance, yes—I believe new technologies are genuinely helping people improve their health, provided they are used wisely. Wearable sensors can detect irregular heart rhythms early, and health apps lower the barrier to fitness guidance and telemedicine. While excessive screen time remains a risk, the overall empowerment and preventative awareness that technology brings far outweigh the drawbacks.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>On balance, I believe the answer is yes, provided that [condition]. While drawbacks like [risk] still exist, the benefits of [key advantage] clearly outweigh them.</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-jobs">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 04 · 职业、工作环境与安全 · 152 words</div>
+            <h3>Jobs — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a job that requires good technology skills.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>介绍“数据分析师 (Data Analyst)”或“数字产品设计师”——既能紧扣科技技能（Python/可视化/AI协作），又好结合大学所学专业！</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe a career you would like to pursue in the future. ｜ Describe a job that is important for society.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Job: Data Analyst (interprets complex data for business/healthcare decisions)</li><li>Tech skills: Python/SQL, data visualisation dashboards, AI tools</li><li>Human skills too: translating numbers into plain language for teams</li><li>Why appealing: high demand, solves real problems, bridges tech &amp; people</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Definition</strong>
+                <span>岗位定义引入</span>
+              </div>
+              <div class="seg-body">
+                <p>A profession that <mark class="c1-mark">heavily relies on</mark> strong <mark class="c1-mark">technological competence</mark> today is that of a data analyst, a role that has become <mark class="c1-mark">indispensable across industries</mark> ranging from finance to healthcare.</p>
+                <div class="seg-phrases">得分词伙：heavily relies on · technological competence · indispensable across industries</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Technical Skill Breakdown</strong>
+                <span>核心技术栈</span>
+              </div>
+              <div class="seg-body">
+                <p>To perform this job effectively, an analyst must be <mark class="c1-mark">proficient in</mark> programming languages such as Python or SQL to clean and <mark class="c1-mark">extract massive datasets</mark>. On top of coding, they need to master <mark class="c1-mark">data visualisation</mark> software and modern AI-assisted tools to turn <mark class="c1-mark">raw, chaotic numbers</mark> into clear, interactive dashboards that highlight <mark class="c1-mark">emerging trends</mark>.</p>
+                <div class="seg-phrases">得分词伙：proficient in · extract massive datasets · data visualisation · raw, chaotic numbers · emerging trends</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Beyond Tech (Human Value)</strong>
+                <span>软技能与社会价值</span>
+              </div>
+              <div class="seg-body">
+                <p>However, <mark class="c1-mark">technical skills alone</mark> are never enough. A truly skilled data analyst must also communicate those <mark class="c1-mark">digital insights</mark> in plain, persuasive language so that managers can make <mark class="c1-mark">informed strategic decisions</mark>—for instance, helping a hospital allocate medical staff more efficiently or helping a company reduce supply-chain waste.</p>
+                <div class="seg-phrases">得分词伙：technical skills alone · digital insights · informed strategic decisions · allocate efficiently</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Future Outlook</strong>
+                <span>展望收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>What fascinates me most about this career is how it <mark class="c1-mark">bridges hard technology with</mark> real-world problem solving, making it both <mark class="c1-mark">intellectually demanding</mark> and <mark class="c1-mark">deeply impactful</mark>.</p>
+                <div class="seg-phrases">得分词伙：bridges hard technology with · intellectually demanding · deeply impactful</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>不管你是什么专业，Data Analyst 都可以说成“比如应用在我们学科/医疗/城市管理里”，完全不会露怯，且和 Part 2 工作场所/远程办公无缝衔接。
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some different workplaces?</div>
+              <div class="recall">官方样题补充：What are some dangerous jobs? (如 firefighters, deep-sea divers, construction workers)</div>
+              <div class="bullets">
+                <div class="bullet-item">室内白领：corporate offices, co-working spaces</div><div class="bullet-item">专业场所：hospitals, research laboratories, schools</div><div class="bullet-item">灵活/户外：home offices, construction sites, emergency field locations</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Modern workplaces vary enormously depending on the industry. Traditional settings include corporate offices and co-working spaces designed for teamwork, alongside specialised environments like hospitals, laboratories, and manufacturing plants. Meanwhile, many professionals now work remotely from home offices, whereas essential workers—such as firefighters or construction engineers—operate outdoors in high-risk environments.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Depending on the profession, there is a wide spectrum—from conventional settings like [example 1], to specialised facilities such as [example 2], and more flexible or high-risk environments like [example 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why is a comfortable working environment important?</div>
+              <div class="recall">官方样题补充：Why do some people enjoy doing dangerous jobs? (肾上腺素刺激、拯救生命的强烈使命感、高薪或荣誉)</div>
+              <div class="bullets">
+                <div class="bullet-item">生理与效率：减少疲劳与颈椎伤病，直接提高专注度</div><div class="bullet-item">心理归属：缓解职场高压与倦怠感 (burnout)</div><div class="bullet-item">企业留人：降低离职率，激发团队创造力</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>A comfortable workplace directly shapes both employee wellbeing and company performance. Physically, proper lighting, quiet zones, and ergonomic furniture reduce fatigue and prevent long-term health issues. Psychologically, a supportive and pleasant atmosphere lowers daily stress, prevents burnout, and motivates staff to stay loyal and creative over the long term.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>This matters on two distinct levels. Physically, [direct benefit]; and psychologically, it helps reduce [stress/burnout] while encouraging greater [positive output].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can companies improve their employees’ working conditions?</div>
+              <div class="recall">官方样题补充：How can people help to reduce the everyday need for emergency services? (定期体检与居家防火检查、遵守交规、普及基础急救知识)</div>
+              <div class="bullets">
+                <div class="bullet-item">硬件升级：人体工学椅、护眼照明、安静休息区</div><div class="bullet-item">制度优化：弹性上下班、尊重下班时间不发消息</div><div class="bullet-item">人文关怀：提供心理咨询与带薪休假保障</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Companies can upgrade working conditions through both physical investment and cultural policy. On the practical side, providing ergonomic desks, natural light, and dedicated break areas makes the office healthier. Just as importantly, management can introduce flexible working hours and respect boundaries after work, ensuring employees have time to recharge properly.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Organisations can make meaningful improvements by combining practical upgrades, such as [action 1], with supportive policies like [action 2] to protect overall wellbeing.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Which do you think is better? Working from home or at the workplace?</div>
+              <div class="recall">官方样题补充：Do you think that emergency services should be free for everyone? (应该免费保障生命平等，但应对恶意虚报惩罚)</div>
+              <div class="bullets">
+                <div class="bullet-item">居家优势：省通勤时间、自由灵活；缺点：易孤独、沟通效率低</div><div class="bullet-item">现场优势：面对面协作激发灵感、工作生活界限清晰</div><div class="bullet-item">结论：每周2-3天在岗的混合办公 (hybrid model) 兼顾效率与协作</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Both setups have clear merits, so I think a hybrid model actually works best, though if forced to choose, working at the workplace has a slight edge for career growth. Offices foster spontaneous collaboration, mentorship, and a healthy boundary between work and personal life. While working from home saves commuting time, prolonged isolation can easily weaken team cohesion.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>While [Option A] certainly saves [time/cost], I believe [Option B / a balanced hybrid approach] holds an edge overall, because it preserves [crucial human/social factor].</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-people">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 05 · 历史人物与名人效应 · 159 words</div>
+            <h3>People — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a person from history who made a big impact.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>推荐讲“屠呦呦 (Tu Youyou)”！西浦考官极其熟悉且认可：发现青蒿素、挽救数百万生命、几十年冷板凳科研精神、首位中国本土诺贝尔科学奖得主。词汇高级且无需复杂历史专有名词。</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe a famous person or role model you admire. ｜ Describe someone who made an important contribution to science or society.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Who: Tu Youyou, Chinese pharmaceutical chemist (1930–)</li><li>Achievement: discovered artemisinin (青蒿素) in 1970s to treat malaria</li><li>Challenge: screened thousands of traditional herbal recipes, tested on herself</li><li>Impact: saved millions of lives globally; 2015 Nobel Prize; resilience &amp; humility</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Introduction</strong>
+                <span>人物定位引入</span>
+              </div>
+              <div class="seg-body">
+                <p>A <mark class="c1-mark">historical figure</mark> whose contribution continues to inspire millions around the world is Tu Youyou, the pioneering Chinese pharmaceutical chemist who discovered artemisinin to <mark class="c1-mark">treat malaria</mark>.</p>
+                <div class="seg-phrases">得分词伙：historical figure · pioneering pharmaceutical chemist · treat malaria</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Struggles &amp; Breakthrough</strong>
+                <span>探索与突破过程</span>
+              </div>
+              <div class="seg-body">
+                <p>Back in the late 1960s, malaria was a <mark class="c1-mark">devastating global disease</mark>, and existing drugs were losing effectiveness. Leading a small research team with very <mark class="c1-mark">limited laboratory equipment</mark>, Tu Youyou <mark class="c1-mark">systematically reviewed</mark> over two thousand ancient Chinese medical texts. After hundreds of <mark class="c1-mark">failed experiments</mark>, she finally identified sweet wormwood extract as a promising candidate—and even <mark class="c1-mark">volunteered to test</mark> the drug’s safety on herself first.</p>
+                <div class="seg-phrases">得分词伙：devastating global disease · limited laboratory equipment · systematically reviewed · failed experiments · volunteered to test</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Global Impact</strong>
+                <span>深远世界影响</span>
+              </div>
+              <div class="seg-body">
+                <p>Her breakthrough eventually led to therapies that have <mark class="c1-mark">saved millions of lives</mark>, particularly in <mark class="c1-mark">developing regions</mark>, and earned her the Nobel Prize in Physiology or Medicine in 2015. What makes her story extraordinary is that she never <mark class="c1-mark">chased personal fame</mark> or wealth during decades of <mark class="c1-mark">quiet research</mark>.</p>
+                <div class="seg-phrases">得分词伙：saved millions of lives · developing regions · chased personal fame · quiet research</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Wrap-up</strong>
+                <span>个人启发收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>To me, Tu Youyou proves that true greatness comes from <mark class="c1-mark">persistence</mark>, <mark class="c1-mark">intellectual curiosity</mark>, and combining <mark class="c1-mark">traditional wisdom with modern science</mark> to <mark class="c1-mark">serve humanity</mark>.</p>
+                <div class="seg-phrases">得分词伙：persistence · intellectual curiosity · traditional wisdom with modern science · serve humanity</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>如果问“当代你敬佩的榜样”或“有贡献的科学家”，屠呦呦（依然健在、也是历史级贡献者）照样 100% 切题！
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some ways to become famous?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">传统实力派：体育冠军、影视演员、音乐人、畅销书作家</div><div class="bullet-item">专业贡献派：科学家、企业家、社会活动家</div><div class="bullet-item">数字时代新路径：短视频博主、直播主（viral content）</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Traditionally, people achieved fame through exceptional talent in entertainment, professional sports, or groundbreaking contributions to science and literature. Today, however, social media platforms have created entirely new pathways. Ordinary individuals can rapidly gain global recognition by producing viral videos, sharing niche expertise online, or building a relatable personal brand.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Paths to [status] have shifted over time: conventionally, people relied on [traditional route], whereas today, digital platforms allow individuals to gain attention through [modern route].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why do some people want to be famous?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">物质驱动：高收入、商业代言与稀缺资源机会</div><div class="bullet-item">心理驱动：渴望被看见、被喜爱与实现自我价值</div><div class="bullet-item">社会驱动：拥有话语权去推动自己关心的社会公益议题</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>For many individuals, fame is closely associated with financial security, luxury, and exclusive career opportunities. Beyond material rewards, there is a deep psychological desire for validation and belonging—knowing that millions of people admire your work feels empowering. Some also seek fame because a large platform allows them to influence public opinion and champion social causes.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>The motivation behind this usually blends external and internal factors: externally, it brings [tangible benefit], while internally, it satisfies the human desire for [psychological need].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can celebrities help people improve their lives?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">慈善募捐：为贫困地区教育、罕见病研究筹集资金</div><div class="bullet-item">正向倡导：用影响力宣传心理健康、环保低碳、拒绝校园霸凌</div><div class="bullet-item">资源赋能：分享真实奋斗历程，鼓励普通青少年坚持梦想</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Celebrities possess enormous visibility, which they can channel into meaningful social good. First, they can establish charitable foundations or host fundraising events for education and healthcare. Equally valuable is raising awareness—when public figures speak openly about mental health, environmental protection, or equality, it reduces stigma and inspires millions of fans to take positive action.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Public figures can make a real difference by using their reach in two ways: tangibly through [direct action/funding], and culturally by raising awareness about [important issue].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Do you think it is a good idea to listen to the advice of celebrities?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">分领域看待：健身/表演经验可借鉴；医学、金融投资、政治等专业领域不应轻信</div><div class="bullet-item">警惕商业利益：很多建议背后其实是付费广告或赞助 (sponsored endorsements)</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Generally speaking, it is risky to follow celebrity advice uncritically. While an athlete’s training tips or an actor’s perseverance story can be genuinely motivating, fame does not equal expertise in fields like medicine, nutrition, or finance. Since many recommendations are tied to paid sponsorships, people should always verify advice with qualified professionals.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Generally speaking, it is unwise to accept this uncritically. While it may apply in [narrow area], [subject] lacks expertise in [critical area], so people should rely on verified evidence instead.</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-environment">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 06 · 环境污染与循环回收 · 156 words</div>
+            <h3>Environment — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe some types of pollution that affect your city.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>城市常见“空气污染（尾气/冬季雾霾）+ 塑料/外卖垃圾污染”，并点出近年电动公交与垃圾分类带来的积极改善。</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe an environmental problem in your country and how it is being addressed. ｜ Describe a green initiative you have noticed in your city.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Pollution 1: Air pollution (vehicle emissions, seasonal haze)</li><li>Pollution 2: Plastic &amp; takeaway packaging waste (delivery boom)</li><li>Pollution 3 (brief): Traffic noise in busy districts</li><li>Positive shift: electric buses, strict sorting bins, metro expansion</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Context</strong>
+                <span>切入城市现状</span>
+              </div>
+              <div class="seg-body">
+                <p>Like many <mark class="c1-mark">rapidly developing urban centres</mark>, my city faces several environmental challenges, with air pollution and plastic waste being the two <mark class="c1-mark">most noticeable issues</mark> in daily life.</p>
+                <div class="seg-phrases">得分词伙：rapidly developing urban centres · most noticeable issues</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Air &amp; Noise Pollution</strong>
+                <span>空气与交通污染</span>
+              </div>
+              <div class="seg-body">
+                <p>Firstly, air quality is <mark class="c1-mark">periodically affected by</mark> heavy <mark class="c1-mark">traffic emissions</mark> and industrial activity nearby. During rush hour, thousands of private cars crowd the main roads, releasing <mark class="c1-mark">exhaust fumes</mark> that sometimes create hazy skies and irritate people’s <mark class="c1-mark">respiratory systems</mark>, not to mention the constant traffic noise in commercial districts.</p>
+                <div class="seg-phrases">得分词伙：periodically affected by · traffic emissions · exhaust fumes · respiratory systems</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Plastic &amp; Takeaway Waste</strong>
+                <span>塑料与外卖包装污染</span>
+              </div>
+              <div class="seg-body">
+                <p>Secondly, the convenience of online food delivery has generated an alarming amount of <mark class="c1-mark">single-use plastic</mark> pollution. Walk past any residential bin after lunch, and you will see piles of <mark class="c1-mark">disposable containers</mark>, plastic bags, and cutlery that <mark class="c1-mark">take centuries to decompose</mark> if they are not properly recycled.</p>
+                <div class="seg-phrases">得分词伙：single-use plastic · disposable containers · take centuries to decompose</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Progress &amp; Wrap-up</strong>
+                <span>改善与展望收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>Encouragingly, the local government has started replacing fuel buses with <mark class="c1-mark">electric fleets</mark> and enforcing <mark class="c1-mark">waste-sorting schemes</mark>. Although pollution has not disappeared overnight, these visible changes show that <mark class="c1-mark">urban growth and sustainability</mark> can move forward together.</p>
+                <div class="seg-phrases">得分词伙：electric fleets · waste-sorting schemes · urban growth and sustainability</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>注意与 Part 2 呼应：Part 1 讲了外卖塑料盒难降解，Part 2 考官问“什么能回收/为什么回收重要”时立刻可以接着往下聊！
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some items that can be recycled?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">纸类：cardboard boxes, newspapers, old textbooks</div><div class="bullet-item">塑料与金属：beverage bottles, aluminium cans</div><div class="bullet-item">玻璃与电子：glass jars, broken electronics (e-waste) 需专门处理</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>A wide range of everyday household items can be recycled if sorted correctly. Common examples include paper products like cardboard delivery boxes and old notebooks, aluminium drink cans, glass jars, and rigid plastics such as water bottles. Additionally, electronic waste—including outdated smartphones and batteries—can be processed at specialised centres to recover valuable metals.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Everyday items suitable for [process] fall into several groups: standard household materials like [example 1 &amp; 2], as well as specialised items such as [example 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why is recycling important for our environment?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">减量降污：大幅减少填埋与焚烧带来的土壤/空气毒素</div><div class="bullet-item">资源节能：再生铝和再生纸比全新开采节省大量水电与森林</div><div class="bullet-item">保护生态：防止塑料微粒流入海洋伤害生物</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Recycling plays a vital role in protecting ecosystems and conserving finite resources. First, it diverts tons of waste away from overflowing landfills and incinerators, which reduces soil contamination and greenhouse gas emissions. Second, manufacturing products from recycled aluminium or paper consumes far less energy and water than extracting raw materials from scratch.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Its importance lies in two major impacts: first, it prevents harm by reducing [negative consequence]; second, it conserves [valuable resource] compared to starting from scratch.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can local communities encourage more people to recycle?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">降低门槛：色彩清晰图标+方便投放的回收点</div><div class="bullet-item">正向激励：扫码积分换垃圾袋或咖啡券 (deposit-return / points)</div><div class="bullet-item">社区宣传：组织邻里旧物交换与环保工作坊</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Local communities can boost participation by making recycling both effortless and rewarding. Installing clearly colour-coded bins with visual illustrations removes confusion about what goes where. On top of convenience, introducing small incentive programmes—such as earning community points or grocery vouchers for returning bottles—motivates residents to turn occasional recycling into a lasting habit.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Communities can encourage better habits by combining convenience with incentives: making [process] effortless through [practical change], while rewarding participation via [incentive].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Do you think that recycling has a significant impact on the environment?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">肯定面：确实减少资源浪费，培养公民环保意识</div><div class="bullet-item">批判辩证面：仅靠末端回收不够，因为回收率有限且仍耗能；源头“减少消费”与政府限制过度包装才更具决定性</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Yes, recycling makes a meaningful difference, though it is certainly not a complete solution on its own. While it reduces landfill pressure and raises public awareness, processing waste still requires energy and many plastics can only be recycled once or twice. Therefore, recycling achieves its real impact only when paired with reducing unnecessary consumption and holding manufacturers accountable for excessive packaging.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>It certainly has a positive impact, though it is not a silver bullet on its own. While it helps with [benefit], genuine long-term progress requires pairing it with [deeper systemic change].</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-technology">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 07 · 科技设备与网络隐私 · 186 words</div>
+            <h3>Technology — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a device that is helpful in your life.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>强烈推荐讲“平板电脑 + 触控笔 (Tablet with a stylus / iPad)”或“笔记本电脑 (Laptop)”。既可用来看课件/记无纸化笔记，又能顺滑引出 Part 2 的联网设备与隐私保护！</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe a piece of technology you use every day for study or work. ｜ Describe an app or digital tool that saves you time.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Device: Tablet with stylus (bought before starting university)</li><li>Academic use: annotating PDF lecture slides, organising digital folders</li><li>Daily life use: reading e-books, video calls, split-screen multitasking</li><li>Why indispensable: lightweight, paperless, saves hours of searching notes</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Introduction</strong>
+                <span>设备引出</span>
+              </div>
+              <div class="seg-body">
+                <p>If I had to choose one technological device that has become <mark class="c1-mark">truly indispensable</mark> in my daily routine, it would be my tablet <mark class="c1-mark">paired with a digital stylus</mark>, which I purchased right before starting university.</p>
+                <div class="seg-phrases">得分词伙：truly indispensable · paired with a digital stylus</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Academic Productivity</strong>
+                <span>学习核心用途</span>
+              </div>
+              <div class="seg-body">
+                <p>Its biggest impact has been on how I study. Instead of carrying stacks of heavy textbooks and <mark class="c1-mark">loose paper handouts</mark> across campus, I download all my lecture slides as PDFs and <mark class="c1-mark">annotate them directly</mark> during class. Whenever I need to revise for an exam, I can <mark class="c1-mark">instantly search</mark> my handwritten notes by keyword—a feature that <mark class="c1-mark">saves me hours</mark> of flipping through notebooks.</p>
+                <div class="seg-phrases">得分词伙：loose paper handouts · annotate them directly · instantly search · saves me hours</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Everyday Versatility</strong>
+                <span>生活多面助手</span>
+              </div>
+              <div class="seg-body">
+                <p>Beyond coursework, the device is <mark class="c1-mark">remarkably versatile</mark>. I use the <mark class="c1-mark">split-screen mode</mark> to read academic articles on one side while <mark class="c1-mark">drafting outlines</mark> on the other, and in the evenings I rely on it to video-call my family or unwind with documentaries. Its lightweight design means I can turn any quiet corner of a café or library into a <mark class="c1-mark">productive workspace</mark>.</p>
+                <div class="seg-phrases">得分词伙：remarkably versatile · split-screen mode · drafting outlines · productive workspace</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Balance</strong>
+                <span>理性总结收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>Of course, I still try to turn off social notifications while studying to <mark class="c1-mark">avoid distractions</mark>. Overall, this compact device has transformed my <mark class="c1-mark">learning efficiency</mark> and noticeably <mark class="c1-mark">reduced my paper waste</mark>.</p>
+                <div class="seg-phrases">得分词伙：avoid distractions · learning efficiency · reduced my paper waste</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>注意避坑：讲平板或笔记本电脑比讲“智能手机”更容易拿高分，因为学术场景细节丰富，不容易流于“刷视频/聊天”的口水话。
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some devices that use the internet?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">个人移动终端：smartphones, laptops, tablets</div><div class="bullet-item">智能居家硬件：smart TVs, voice assistants, security cameras</div><div class="bullet-item">出行与穿戴：smartwatches, GPS car navigation systems</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Nowadays, internet connectivity extends far beyond traditional computers. On a personal level, almost everyone relies on smartphones, laptops, and tablets for communication and study. Beyond those, the Internet of Things has connected everyday objects—such as smartwatches, smart TVs, voice-controlled home speakers, and even modern refrigerators or car navigation systems.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Internet-enabled devices have expanded from traditional tools like [example 1] to everyday mobile gadgets such as [example 2], and even connected household appliances like [example 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why might it be dangerous to share personal information online?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">财产与诈骗风险：身份证号、手机号、行程泄露易遭精准电信诈骗</div><div class="bullet-item">人身与名誉风险：家庭住址或实时定位被恶意追踪</div><div class="bullet-item">永久留痕：信息一旦上传即失去控制权 (permanent digital footprint)</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Sharing sensitive personal details online exposes individuals to both financial and physical risks. Cybercriminals can exploit phone numbers, addresses, or birth dates to commit identity theft or launch convincing phishing scams. Even more concerning, once private photos or location details are uploaded to the internet, they leave a permanent digital footprint that is nearly impossible to erase completely.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Exposing [sensitive element] carries serious risks: financially, it leaves people vulnerable to [threat 1], and long-term, it creates [lasting consequence] that is hard to reverse.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can internet users protect their privacy?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">账号防护：不同平台用独立强密码 + 开启双因素认证 (2FA)</div><div class="bullet-item">权限管理：关闭非必要定位与麦克风权限，发朋友圈屏蔽具体定位</div><div class="bullet-item">网络习惯：不点击陌生链接，不用无密码公共 Wi-Fi 登录网银</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Users can significantly strengthen their online privacy through a few simple habits. Enabling two-factor authentication and using unique, strong passwords across accounts immediately blocks most unauthorised logins. In addition, people should regularly review app permissions to stop unnecessary location tracking, and avoid entering sensitive banking details when connected to unsecured public Wi-Fi.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Individuals can safeguard themselves by adopting practical security habits: technically, [action 1] adds a strong barrier, while behaviourally, [action 2] minimises unnecessary exposure.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Do you think technology companies should be responsible for online safety?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">平台主责：公司掌控代码、算法与庞大数据库，有义务默认加密并打击钓鱼账号</div><div class="bullet-item">用户协同：政府立法监管 + 用户保持常识警惕，多方共治才有效</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Yes, I strongly believe technology companies bear the primary responsibility for online safety. Because these corporations design the platforms and profit from user data, they have the technical expertise and resources to enforce end-to-end encryption and detect fraudulent accounts. While users should certainly exercise common sense, ordinary people cannot be expected to defend against sophisticated cyberattacks alone.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Yes, I believe [institutions/companies] hold the primary responsibility here, since they have the resources and control to [systemic protection], even though individuals must also exercise basic caution.</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-education">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 08 · 学科挑战、考试与压力管理 · 152 words</div>
+            <h3>Education — 通用高分答案与 Part 2 问答框架</h3>
+            
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a subject that you found challenging at school.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>讲“高中物理 / 高等数学 (Physics / Calculus)”：公式理解抽象、初期刷题受挫，通过画概念图找规律 + 主动请教老师逆袭。</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe an exam or academic project you worked very hard for. ｜ Describe a teacher who helped you overcome a difficulty in a subject.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Subject: High school Physics (specifically electromagnetism)</li><li>Why tough: abstract concepts, connecting formulas to real problems</li><li>Turning point: teacher advised visualising processes instead of rote memorising</li><li>Outcome: scores improved, gained logical problem-solving mindset</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Context</strong>
+                <span>切题引入</span>
+              </div>
+              <div class="seg-body">
+                <p>Looking back on my <mark class="c1-mark">secondary school years</mark>, the subject I found most <mark class="c1-mark">intellectually challenging</mark> was definitely Physics, particularly topics like <mark class="c1-mark">electromagnetism</mark> and mechanics.</p>
+                <div class="seg-phrases">得分词伙：secondary school years · intellectually challenging · electromagnetism</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. The Struggle</strong>
+                <span>具体困难所在</span>
+              </div>
+              <div class="seg-body">
+                <p>Unlike subjects where memorising facts could <mark class="c1-mark">guarantee a decent mark</mark>, Physics demanded <mark class="c1-mark">abstract thinking</mark> and the ability to apply multiple formulas to unfamiliar real-world scenarios. At first, I made the mistake of memorising equations <mark class="c1-mark">mechanically</mark> without grasping the <mark class="c1-mark">underlying principles</mark>, so whenever a test question changed the setup slightly, I froze.</p>
+                <div class="seg-phrases">得分词伙：guarantee a decent mark · abstract thinking · mechanically · underlying principles</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Turning Point &amp; Method</strong>
+                <span>破局方法</span>
+              </div>
+              <div class="seg-body">
+                <p>The <mark class="c1-mark">turning point</mark> came when my Physics teacher suggested drawing step-by-step force diagrams before writing down a single number. I also formed a weekend <mark class="c1-mark">study pair</mark> with a classmate so we could explain difficult concepts to each other in simple terms—because teaching someone else quickly <mark class="c1-mark">exposes gaps in your own understanding</mark>.</p>
+                <div class="seg-phrases">得分词伙：turning point · step-by-step diagrams · study pair · exposes gaps in your own understanding</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Impact</strong>
+                <span>升华收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>Gradually, my test results climbed, and more importantly, I developed a calm, <mark class="c1-mark">analytical mindset</mark>. Even today, that experience reminds me to prioritise <mark class="c1-mark">deep comprehension</mark> over <mark class="c1-mark">rote memorisation</mark>.</p>
+                <div class="seg-phrases">得分词伙：analytical mindset · deep comprehension · rote memorisation</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>如果你是文科生，把 “Physics” 换成 “Advanced Mathematics” 或 “Academic Essay Writing”，整套“机械记忆失败 → 理解底层逻辑 + 同伴互讲”结构照搬即可！
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some different types of exams?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">传统笔试：closed-book written tests (multiple-choice + essays)</div><div class="bullet-item">开卷/限时论文：open-book exams / take-home assessments</div><div class="bullet-item">口语与实操：oral interviews, lab practical tests</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Educational institutions use several distinct exam formats depending on what skills they want to test. The most traditional type is closed-book written exams, combining multiple-choice questions with analytical essays. Beyond that, many universities employ open-book exams to test critical application rather than memory, as well as oral exams—just like this speaking interview—and practical lab assessments.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Depending on the learning objectives, [category] includes traditional forms like [type 1], alongside applied formats such as [type 2] and interactive ones like [type 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why is it important to create a study schedule for exams?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">防止拖延与突击：避免考前通宵 cramming 导致记忆混乱</div><div class="bullet-item">合理分配资源：给薄弱科目留出充足缓冲</div><div class="bullet-item">心理掌控感：清晰可见的每日任务减少迷茫恐慌</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Creating a study schedule is crucial because it prevents last-minute cramming, which rarely leads to long-term retention. By breaking revision into daily blocks weeks in advance, students can allocate extra time to weaker topics without neglecting easier ones. Equally important, having a clear checklist gives students a sense of control, which dramatically lowers pre-exam panic.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Establishing a structured plan is vital for two reasons: academically, it prevents [negative habit] and ensures balanced coverage; psychologically, it provides a clear sense of control.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can students deal with stress before an exam?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">规律间歇：用 45 分钟专注+10 分钟起身拉伸替代连续熬夜</div><div class="bullet-item">身体调节：轻度运动（散步/慢跑）与充足睡眠比多背两页书更重要</div><div class="bullet-item">预期管理：全真计时做一套模拟题，减少对考场未知的恐惧</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>To manage pre-exam stress effectively, students need to balance focused study with deliberate recovery. Studying in forty-five-minute blocks followed by short screen-free breaks keeps the brain fresh. Physical movement—such as taking a brisk twenty-minute walk outdoors—helps burn off nervous energy, and getting a full night’s sleep before the exam is far more effective than staying up all night.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>To handle [pressure] constructively, students should pair smart pacing, like [technique 1], with physical self-care such as [technique 2] to keep their mind sharp.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Which do you think is better? More exams or more coursework?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">笔试局限：高风险偶然性强、偏重死记硬背</div><div class="bullet-item">作业优势：鼓励持续阅读、独立调研、团队合作且更贴近真实职场</div><div class="bullet-item">立场：偏向以平时作业为主、辅以适度考试防止 AI 代写</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Personally, I favour placing greater emphasis on coursework rather than relying heavily on high-stakes exams. Coursework—such as essays, research projects, and presentations—encourages continuous effort, critical research, and real-world problem solving, whereas a single two-hour exam can be ruined by temporary illness or anxiety. That said, keeping a few controlled exams helps ensure academic integrity.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Personally, I favour [Option A] over heavy reliance on [Option B], because it rewards [deeper skill] rather than temporary performance—though keeping a small balance of [Option B] helps maintain fairness.</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-places">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 09 · 地点、家乡与建筑绿地 · 161 words</div>
+            <h3>Places — 通用高分答案与 Part 2 问答框架</h3>
+            <div class="recall">★ 考场高频回忆：曾考过“描述你的家乡 (Hometown)”与“建筑 (Architecture)”！</div>
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a place where you had a special experience.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>以“苏州平江路 / 拙政园或金鸡湖畔（Suzhou: ancient architecture meets modern lakeside park）”为核心模板！既能当“特别经历的地点”，也能秒改成“参观过的城市 / 家乡 / 印象深刻的建筑”！</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>官方样题：Describe a city that you have visited. ｜ 回忆群真题：Describe your hometown / Describe an impressive building or piece of architecture.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Where: Pingjiang Road / Humble Administrator’s Garden or Jinji Lake in Suzhou</li><li>What makes it special: blend of white-walled classical architecture &amp; serene waterways</li><li>The experience: evening walk after busy week, local tea house, peaceful atmosphere</li><li>Why memorable: restored my inner calm &amp; appreciation for cultural heritage</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Location</strong>
+                <span>地点介绍（可无缝替换家乡/城市）</span>
+              </div>
+              <div class="seg-body">
+                <p>A place where I had a <mark class="c1-mark">truly unforgettable experience</mark>—and one that perfectly captures the charm of Suzhou—is the historic Pingjiang Road district, famous for its traditional <mark class="c1-mark">white-walled architecture</mark> and <mark class="c1-mark">peaceful canals</mark>.</p>
+                <div class="seg-phrases">得分词伙：truly unforgettable experience · white-walled architecture · peaceful canals</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Sensory &amp; Architectural Details</strong>
+                <span>建筑与环境细节</span>
+              </div>
+              <div class="seg-body">
+                <p>What immediately strikes you upon arriving is the <mark class="c1-mark">harmonious blend</mark> of heritage and everyday life. Narrow <mark class="c1-mark">cobblestone alleys</mark> run alongside shaded waterways, lined with wooden teahouses, <mark class="c1-mark">curved tiled roofs</mark>, and small independent bookshops. Unlike overcrowded tourist traps, early evening there feels remarkably <mark class="c1-mark">authentic and unhurried</mark>.</p>
+                <div class="seg-phrases">得分词伙：harmonious blend · cobblestone alleys · curved tiled roofs · authentic and unhurried</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. The Special Experience</strong>
+                <span>个人特别经历</span>
+              </div>
+              <div class="seg-body">
+                <p>I visited this neighbourhood right after finishing a <mark class="c1-mark">particularly stressful week</mark> of university assignments. Sitting by the water with a cup of local green tea, listening to gentle background music and watching <mark class="c1-mark">lanterns light up</mark> along the stone bridges, I felt all my academic <mark class="c1-mark">tension gradually melt away</mark>.</p>
+                <div class="seg-phrases">得分词伙：particularly stressful week · lanterns light up · tension gradually melt away</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Wrap-up</strong>
+                <span>升华收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>That evening reminded me how strongly physical spaces <mark class="c1-mark">shape our emotional wellbeing</mark>. Whenever I need a <mark class="c1-mark">mental reset</mark> or want to show friends the <mark class="c1-mark">cultural soul</mark> of the city, this timeless place is always my first choice.</p>
+                <div class="seg-phrases">得分词伙：shape our emotional wellbeing · mental reset · cultural soul</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>考场救命变体切换：①考“Hometown”：把第 1 句改成 &quot;...in my hometown of [城市名], there is a historic neighbourhood...&quot;；②考“Architecture”：重点放大第 2 段的 white-walled architecture, curved tiled roofs, harmonious blend with modern buildings（如东方之门或西浦中心楼）。
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some famous places in Suzhou?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">古典园林：Humble Administrator’s Garden (拙政园) 等 UNESCO 遗产</div><div class="bullet-item">文化建筑：Suzhou Museum (贝聿铭设计，古典与现代融合)</div><div class="bullet-item">现代地标：Jinji Lake &amp; Suzhou Center (金鸡湖现代化天际线)</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Suzhou is renowned for seamlessly combining ancient heritage with modern urban design. Historically, its UNESCO-listed classical gardens—such as the Humble Administrator’s Garden—and the Suzhou Museum designed by I. M. Pei attract visitors from across the globe. On the modern side, Jinji Lake in Suzhou Industrial Park offers a vibrant skyline, lakeside parks, and contemporary cultural venues.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>This city is best known for blending tradition with modernity: on the historical side, landmarks like [place 1 &amp; 2] stand out, while contemporary areas such as [place 3] showcase rapid development.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">Why are parks and green spaces important in cities?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">生态净化：吸附粉尘、吸收碳排放、缓解城市热岛效应</div><div class="bullet-item">身心健康：提供免费慢跑骑行场地，降低都市生活压抑感</div><div class="bullet-item">社区连接：老人、孩子与上班族共享的包容性公共空间</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Urban parks act as the lungs of a city, both ecologically and socially. Environmentally, trees filter air pollutants, cool down concrete neighbourhoods during hot summers, and preserve local biodiversity. Socially, green spaces provide free, accessible places for residents of all ages to exercise, walk their dogs, and reconnect with nature, which significantly reduces urban stress.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>These spaces are indispensable on both environmental and social fronts: ecologically, they help [environmental benefit], while for residents, they provide an accessible sanctuary for [health/social benefit].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can people help to maintain green spaces and parks?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">日常文明：做到“无痕游园”（不乱扔垃圾、不折花木、遛狗牵绳）</div><div class="bullet-item">志愿参与：参加周末公园清洁日或社区植树护绿行动</div><div class="bullet-item">公众监督：爱护公共座椅设施，发现破坏及时向管理处反馈</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Maintaining public parks relies heavily on everyday civic responsibility. At the most basic level, visitors should follow a &quot;leave no trace&quot; mindset—taking their litter home, staying on designated pathways, and keeping pets under control. Beyond personal habits, residents can join weekend community clean-up drives or volunteer for local tree-planting initiatives.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Preserving [shared resource] begins with everyday personal responsibility, such as [simple habit], and can be strengthened through collective community efforts like [volunteer action].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Do you think governments should limit the number of buildings in cities?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">支持适度限制：防止交通瘫痪、绿地消失与“混凝土森林”压抑感</div><div class="bullet-item">反对一刀切：城市人口增长需要保障房与公共设施</div><div class="bullet-item">核心结论：与其限制“数量”，不如严格规划“密度与绿地配比”（如建垂直绿化/保护公园红线）</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Rather than imposing a strict cap on the total number of buildings, I believe governments should strictly regulate building density and protect green-space ratios. Growing cities still need affordable housing and schools, so halting construction altogether is unrealistic. However, enforcing height limits near historic districts and requiring developers to include parks ensures cities remain liveable rather than turning into concrete jungles.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Rather than imposing an outright ban or strict cap, I believe authorities should focus on smart regulation—balancing [practical need like housing] with strict protections for [liveability/heritage].</code></p>
+            </div>
+        </div>
+      </article>
+
+      <article class="card topic-article" id="topic-change">
+        <div class="card-header">
+          <div>
+            <div class="meta">TOPIC 10 · 人生变迁与现代交通 · 158 words</div>
+            <h3>Change — 通用高分答案与 Part 2 问答框架</h3>
+            <div class="recall">★ 考场高频回忆：群里同学实测刚考过 Change！务必熟练！</div>
+          </div>
+          <a class="back-top" href="#matrix">↑ 返回总表</a>
+        </div>
+
+        <div class="prompt-box">
+          <div><strong>Part 1 官方原题：</strong>Describe a change that happened during your life.</div>
+          <div class="muted" style="margin-top:4px;"><strong>核心思路：</strong>讲“离开家乡来到新城市读大学（独立生活+跨省高铁/城市地铁出行方式的巨变）”。既完美切中个人成长改变，又顺带埋下 Part 2 现代交通的伏笔！</div>
+          <div class="muted" style="margin-top:4px;"><strong>常见变体：</strong>Describe a positive change in your lifestyle or city in recent years. ｜ Describe a transition from high school to university.</div>
+        </div>
+
+        <div class="prep-notes">
+          <div class="sub-label">60 秒考场草稿速记提纲</div>
+          <ul>
+            <li>Change: Moving from my hometown to live independently at university</li><li>Before: lived with parents, relied on family, rigid daily routine</li><li>After: manage finances, navigate new city via metro/high-speed rail, self-directed study</li><li>Impact: became adaptable, resilient, broadened horizons</li>
+          </ul>
+        </div>
+
+        <div class="speech-section">
+          <div class="sub-label">Part 1 通用两分钟示范稿（四段式）</div>
+          
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>1. Hook &amp; Context</strong>
+                <span>变化引出</span>
+              </div>
+              <div class="seg-body">
+                <p>One of the <mark class="c1-mark">most transformative changes</mark> in my life happened just a few months ago when I left my hometown to <mark class="c1-mark">live independently</mark> and <mark class="c1-mark">begin my university studies</mark> in a new city.</p>
+                <div class="seg-phrases">得分词伙：most transformative changes · live independently · begin my university studies</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>2. Before vs. After Contrast</strong>
+                <span>前后对比（得分关键）</span>
+              </div>
+              <div class="seg-body">
+                <p>Previously, my daily life was <mark class="c1-mark">highly predictable</mark>: my parents took care of meals and household chores, and my routine <mark class="c1-mark">revolved entirely around</mark> high school textbooks. <mark class="c1-mark">Almost overnight</mark>, I had to <mark class="c1-mark">manage my own budget</mark>, coordinate my own academic deadlines, and navigate a much larger city using the metro and high-speed rail.</p>
+                <div class="seg-phrases">得分词伙：highly predictable · revolved entirely around · almost overnight · manage my own budget</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>3. Challenges &amp; Adaptation</strong>
+                <span>适应过程</span>
+              </div>
+              <div class="seg-body">
+                <p>Naturally, the <mark class="c1-mark">transition was not effortless</mark>. During the first couple of weeks, I experienced <mark class="c1-mark">moments of homesickness</mark> and felt unsure about balancing social activities with demanding coursework. Gradually, however, building a consistent weekly schedule and connecting with supportive classmates helped me <mark class="c1-mark">find my footing</mark>.</p>
+                <div class="seg-phrases">得分词伙：transition was not effortless · moments of homesickness · find my footing</div>
+              </div>
+            </div>
+            <div class="seg-row">
+              <div class="seg-label">
+                <strong>4. Reflection &amp; Wrap-up</strong>
+                <span>升华收尾</span>
+              </div>
+              <div class="seg-body">
+                <p>Looking back, this shift taught me that <mark class="c1-mark">real personal growth</mark> rarely happens in comfort. Stepping into an <mark class="c1-mark">unfamiliar environment</mark> has made me far more <mark class="c1-mark">adaptable, self-reliant</mark>, and excited for future challenges.</p>
+                <div class="seg-phrases">得分词伙：real personal growth · unfamiliar environment · adaptable, self-reliant</div>
+              </div>
+            </div>
+        </div>
+
+        <div class="pivot-tip">
+          <strong>临场变题应急切换：</strong>如果问“城市近年来的变化”，可以改口聊“高架桥与地铁网络/共享单车普及”，直接把 Part 2 的素材搬到 Part 1！
+        </div>
+
+        <div class="part2-section">
+          <div class="sub-label">Part 2 考官问答（4 大动词题型示范 + 万能套用框架）</div>
+          
+            <div class="q-block">
+              <div class="q-verb">Question 1 · List / Define</div>
+              <div class="q-title">What are some modern types of transportation?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">轨道骨干：high-speed rail (高铁), automated urban metro systems</div><div class="bullet-item">绿色微出行：electric vehicles (EVs), app-based shared bicycles</div><div class="bullet-item">新兴探索：autonomous shuttle buses / electric scooters</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Modern transportation offers travellers far cleaner and faster options than in the past. Between cities, high-speed rail networks have revolutionised medium-distance travel. Within urban areas, residents commonly rely on extensive underground metro lines, electric buses, and app-based shared bicycles for the &quot;last mile&quot; of their commute, alongside a rapid shift towards private electric vehicles.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Today’s [systems/options] cover multiple layers of need: for long distances we rely on [example 1], while daily urban movement is powered by [example 2] and eco-friendly options like [example 3].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 2 · Explain</div>
+              <div class="q-title">How have those types of transportation improved cities?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">效率提升：准点不受堵车影响，缩短早晚高峰通勤时间</div><div class="bullet-item">空间拓展：把郊区与市中心连通，缓解中心区高房价压力</div><div class="bullet-item">空气改善：电动化与集约出行减少尾气排放</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>First and foremost, reliable metro and rail networks have drastically reduced commuting times and eased road congestion, making cities much more productive. Moreover, high-speed transit connects suburban neighbourhoods to city centres, which spreads economic opportunities and makes housing more affordable. Finally, switching to electric buses and shared bikes directly lowers urban air and noise pollution.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>These advancements have transformed [setting] in three clear ways: boosting efficiency by [benefit 1], expanding accessibility to [benefit 2], and reducing [negative impact].</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 3 · Suggest</div>
+              <div class="q-title">How can governments protect the environment while improving transport systems?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">公交优先与清洁能源：车队全面电动化、票价补贴吸引私家车主弃车乘地铁</div><div class="bullet-item">慢行基础设施：规划有护栏的自行车专用道与阴凉步行道</div><div class="bullet-item">政策引导：市中心收拥堵费反哺环保公交建设</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>Governments can align transport expansion with sustainability by prioritising clean public transit over wider highways. Replacing diesel buses with electric fleets, building protected bike lanes, and keeping metro fares affordable naturally encourages people to leave cars at home. Authorities can also introduce congestion charges in crowded city centres and reinvest that revenue into renewable energy infrastructure.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>Governments can strike this balance by prioritising [sustainable option] over [polluting option], while using smart incentives such as [policy] to shift public behaviour.</code></p>
+            </div>
+            <div class="q-block">
+              <div class="q-verb">Question 4 · Argue / Speculate</div>
+              <div class="q-title">Do you think private vehicles (such as cars) should be banned in cities?</div>
+              
+              <div class="bullets">
+                <div class="bullet-item">绝对禁令不现实：残疾人、老人、夜间急救及公交未覆盖郊区仍刚需汽车</div><div class="bullet-item">折中智慧方案：在历史老街或最拥堵商圈设“无车步行区”，其余区域推广电动车与拥堵费调控</div>
+              </div>
+              <p class="model-ans"><strong>C1 示范回答：</strong>A complete citywide ban on private cars seems unrealistic, as elderly residents, families with young children, and people living in poorly connected suburbs still genuinely depend on them. Instead, I support creating car-free pedestrian zones in historic centres and busy shopping districts while upgrading public transport. Combining restricted core zones with affordable metro networks achieves cleaner air without sacrificing essential mobility.</p>
+              <p class="frame"><strong>万能句式框架：</strong><code>An absolute citywide ban goes too far and would unfairly affect [vulnerable/dependent groups]. A smarter compromise is to restrict [problem] in [specific core zones] while providing better alternatives elsewhere.</code></p>
+            </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="rubric">
+      <h2 style="margin:0 0 12px;font-size:20px;">四、官方考试流程与评分细则</h2>
+      <div class="grid-2">
+        
+      <div class="strategy-card">
+        <div class="meta">Part 1: Individual Talk</div>
+        <h4>第一部分：个人陈述</h4>
+        <div class="muted" style="margin:6px 0;"><strong>准备：</strong>1 min (Notes allowed) ｜ <strong>作答：</strong>Up to 2 mins</div>
+        <p>二选一抽题，提供纸笔写提纲；考官只做点头等非语言鼓励，不打断问答。</p>
+      </div>
+
+      <div class="strategy-card">
+        <div class="meta">Part 2: Interview</div>
+        <h4>第二部分：考官问答</h4>
+        <div class="muted" style="margin:6px 0;"><strong>准备：</strong>0 min (No prep / no card) ｜ <strong>作答：</strong>Max 4 mins (3–4 questions)</div>
+        <p>从剩余话题中二选一（与Part 1不同）；考官连续提问3-4个问题，不能看题卡，需展开理由和例子。</p>
+      </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:200px;">评分维度</th>
+              <th style="width:110px;">最高档分值</th>
+              <th style="width:320px;">C1 / 20pt 官方要求</th>
+              <th>考场实操提分动作</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+      <tr>
+        <td><strong>观点展开与切题度</strong><div class="muted">Idea Development (Part 1 &amp; 2)</div></td>
+        <td class="num">20 pts × 2</td>
+        <td>Response is particularly original or insightful, and contains detailed examples, explanations, or opinions; fully relevant.</td>
+        <td><strong>永远使用 “观点 + 原因 + 具体例子（如苏州/西浦校园经历）” 三段式，避免一句话答完被考官追问 Why。</strong></td>
+      </tr>
+
+      <tr>
+        <td><strong>流利度与逻辑衔接</strong><div class="muted">Fluency &amp; Cohesion</div></td>
+        <td class="num">15 pts (C1)</td>
+        <td>Speaks at length with little effort; hesitations/reformulations sound natural; wide range of cohesive features.</td>
+        <td><strong>减少机械化的 Firstly/Secondly，多用口语化自然过渡：What struck me was..., On top of that..., Looking back...。</strong></td>
+      </tr>
+
+      <tr>
+        <td><strong>词汇丰富度与搭配</strong><div class="muted">Vocabulary</div></td>
+        <td class="num">Rubric Band</td>
+        <td>Wide lexical range allowing reformulation; topic-specific &amp; less common lexis with accurate collocations.</td>
+        <td><strong>每个话题牢记 4–5 个地道学术搭配（如 digital footprint, urban greenery, intrinsic motivation），避免重复 good/bad/important。</strong></td>
+      </tr>
+
+      <tr>
+        <td><strong>语法多样性与准确度</strong><div class="muted">Grammar</div></td>
+        <td class="num">Rubric Band</td>
+        <td>Uses a wide range of complex structures; mostly error-free with only minor slips.</td>
+        <td><strong>每段演讲至少刻意埋入 1 个定语从句、1 个倒装或强调句（Not only did it... / It was ... that...）以及 1 个虚拟/条件句。</strong></td>
+      </tr>
+
+      <tr>
+        <td><strong>发音清晰度与语调</strong><div class="muted">Pronunciation</div></td>
+        <td class="num">Rubric Band</td>
+        <td>Almost always easy to understand; varies prosodic features (stress, intonation, pausing) to convey meaning.</td>
+        <td><strong>关键转折词和重音词放慢停顿半秒，用升调引出悬念、降调收尾，哪怕偶尔有口音也显得从容自信。</strong></td>
+      </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function filterMatrix() {
+      var q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
+      var rows = document.querySelectorAll('#matrixBody tr');
+      rows.forEach(function(row) {
+        var text = (row.getAttribute('data-topic') || '') + ' ' + row.innerText.toLowerCase();
+        row.style.display = !q || text.indexOf(q) !== -1 ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
